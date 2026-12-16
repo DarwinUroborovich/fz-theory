@@ -485,7 +485,7 @@ def bind_inline_math_punctuation(path):
     return bindings
 
 
-def finish_docx(raw_path, output_path, language='ru'):
+def finish_docx(raw_path, output_path, language='en'):
     before = content_signature(raw_path)
     doc = Document(raw_path)
     set_styles(doc)
@@ -536,7 +536,7 @@ def walk(node):
             yield from walk(value)
 
 
-def expand_piecewise_math(ast, language='ru'):
+def expand_piecewise_math(ast, language='en'):
     """Render simple piecewise definitions as separate conditional equalities.
 
     This changes only the Word presentation, not the Markdown source.
@@ -688,7 +688,7 @@ def validate_docx(path, expected_math):
                 'tables': len(tables), 'raw_tex_fragments': 0, 'native_page_field': True}
 
 
-def build(source, destination, temporary, language='ru'):
+def build(source, destination, temporary, language='en'):
     temporary.mkdir(parents=True, exist_ok=True)
     destination.mkdir(parents=True, exist_ok=True)
     markdown_info = validate_markdown(source)
@@ -807,7 +807,8 @@ $$
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--language', choices=('ru', 'en'), default='ru')
+    parser.add_argument('--language', choices=('en', 'ru'), default='en',
+                        help='Edition to build (default: en).')
     parser.add_argument('--main', type=Path)
     parser.add_argument('--supplement', type=Path)
     parser.add_argument('--output-dir', type=Path, default=DEFAULT_OUT)
@@ -816,7 +817,7 @@ def main():
     args = parser.parse_args()
     TMP.mkdir(parents=True, exist_ok=True)
     if args.smoke_test:
-        build(SMOKE_TEST, TMP / 'smoke/output', TMP / 'smoke/build')
+        build(SMOKE_TEST, TMP / 'smoke/output', TMP / 'smoke/build', args.language)
         return
     code = args.language.upper()
     if args.main is None:
