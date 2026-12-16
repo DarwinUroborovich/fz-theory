@@ -1,42 +1,45 @@
-# ENGLISH VERSION (primary for machine reading)
-# RUSSIAN VERSION AVAILABLE IN README.md
-
 cff-version: 1.2.0
-message: "If you use this theory in your research, please cite it as follows"
-
+message: "Please cite the article using the preferred-citation entry."
+title: "Теория FZ: первичная жизнь, внутреннее время и вложенные реальности"
+type: software
 authors:
   - family-names: "DarwinUroborovich"
-    given-names: ""
-
-title: "FZ Theory: The Theory of Nothing"
-version: "1.0.7"
-date-released: 2025-11-15
-
-doi: "10.5281/zenodo.17613144"
-url: "https://github.com/DarwinUroborovich/fz-theory"
-
-license: "MIT"
-type: "software"
-
-references:
-  - type: "dataset"
-    doi: "10.5281/zenodo.17613149"
-    title: "FZ Theory v1.0.6 (Zenodo archived snapshot)"
-    year: 2025
-    authors:
-      - family-names: "DarwinUroborovich"
-        given-names: ""
-
-  # Add your arXiv DOI here when the preprint is approved.
-  # Example placeholder:
-  # - type: "article"
-  #   doi: "10.48550/arXiv.xxxxxxx"
-  #   title: "FZ Theory: The Theory of Nothing"
-  #   year: 2025
-  #   authors:
-  #     - family-names: "DarwinUroborovich"
-  #       given-names: ""
-
-# RUSSIAN VERSION (for reference only)
-# message: "Если вы используете эту теорию в своей работе, пожалуйста, цитируйте её следующим образом"
-# title: "Теория FZ: Самонасыщение додекзистенциальной нулевой области и эволюция бытия"
+version: "2.4"
+date-released: "2026-12-16"
+repository-code: "https://github.com/DarwinUroborovich/fz-theory"
+license: MIT
+url: "https://github.com/DarwinUroborovich/fz-theory/releases/tag/v2.4"
+keywords:
+  - "primary life"
+  - "internal time"
+  - "nested realities"
+  - "conditional probability"
+  - "functional memory"
+  - "FZ Theory"
+abstract: >-
+  A conceptual preprint on primary life and its generative foundation,
+  relational internal time, and nested realizations. Conditional probability
+  results and finite constructions of functional memory are distinguished
+  from ontological postulates and hypotheses of physical realization.
+  Complete Russian and English editions of the same version are provided
+  as separate files, each including the article and mathematical appendices.
+  The accompanying code supports reproducibility of the stated finite
+  and numerical checks.
+  Концептуальный препринт о первичной жизни и её генеративном основании,
+  внутреннем времени и вложенных реализациях. Полные русская и английская
+  редакции одной версии представлены отдельными файлами; каждая включает
+  статью и математические приложения. Условные математические результаты
+  отделены от онтологических постулатов и гипотез физического осуществления.
+preferred-citation:
+  type: article
+  title: "Теория FZ: первичная жизнь, внутреннее время и вложенные реальности"
+  authors:
+    - family-names: "DarwinUroborovich"
+  version: "2.4"
+  year: 2026
+  month: 12
+  date-released: "2026-12-16"
+  url: "https://github.com/DarwinUroborovich/fz-theory/releases/tag/v2.4"
+  languages:
+    - ru
+    - en
