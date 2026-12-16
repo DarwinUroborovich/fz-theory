@@ -46,9 +46,10 @@ The previous manuscript, examples and test suite remain available in the [v1.0.7
 
 The [reproducibility directory](reproducibility/README_EN.md) contains seven executable modules, a common runner, and recorded results. These include exhaustive enumeration of three-bit laws, memory and recovery checks, and calculations of probabilities and minimum integer thresholds with precision control.
 
-To run the checks from the repository root on Linux:
+From the repository root on Linux, verify the checksums before running the calculations. Each run writes a fresh execution manifest, so its checksum changes even when the numerical results match.
 
 ```bash
+sha256sum --check SHA256SUMS
 cd reproducibility
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
