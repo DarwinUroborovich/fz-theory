@@ -1,5 +1,9 @@
-.venv/ 
+.venv/
+.venv-docs/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+/tmp/publication_documents/
+/docs/ARTICLE_RU.md
+/docs/ARTICLE_EN.md
+~$*
+.DS_Store

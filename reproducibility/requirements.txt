@@ -1,0 +1,3 @@
+# Only finite_family_counts.py needs this dependency.
+# This exact NumPy version is used in the supplied execution record.
+numpy==2.3.5

@@ -1,0 +1,323 @@
+{
+  "status": "PASS",
+  "source_sha256": "2422d1db7c22dff0d4663058f3ee580ae573e3a866760627eb2dba14c3803cb5",
+  "method": "Exhaustive finite enumeration, exact rational probabilities",
+  "biased_prior": {
+    "prior_horizon_cases": 48,
+    "action_vectors_checked": 3060,
+    "cases": [
+      {
+        "prior_G1": "0",
+        "trials": 1,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 2,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 3,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 4,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 5,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 6,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 7,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "0",
+        "trials": 8,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 1,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 2,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 3,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 4,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 5,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 6,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 7,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/10",
+        "trials": 8,
+        "best_reactive_survival": "9/10",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 1,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 2,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 3,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 4,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 5,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 6,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 7,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "2/5",
+        "trials": 8,
+        "best_reactive_survival": "3/5",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 1,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 2,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 3,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 4,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 5,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 6,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 7,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1/2",
+        "trials": 8,
+        "best_reactive_survival": "1/2",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 1,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 2,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 3,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 4,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 5,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 6,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 7,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "7/8",
+        "trials": 8,
+        "best_reactive_survival": "7/8",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 1,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 2,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 3,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 4,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 5,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 6,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 7,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      },
+      {
+        "prior_G1": "1",
+        "trials": 8,
+        "best_reactive_survival": "1",
+        "memory_survival": "1"
+      }
+    ]
+  },
+  "correlated_safe_noise": {
+    "weighted_trajectories": 2048,
+    "horizon": 9,
+    "critical_probabilities": [
+      "1/5",
+      "1/3",
+      "1/4"
+    ],
+    "total_probability": "1",
+    "survival": "2/5"
+  },
+  "pairwise_independence_counterexample": {
+    "pairwise_independent": true,
+    "mutually_independent": false,
+    "actual_survival": "1/4",
+    "incorrect_product": "1/8"
+  },
+  "critical_fault_dependence_on_G": {
+    "G_equals_first_critical_fault": true,
+    "critical_faults_mutually_independent": true,
+    "survival": "1/8",
+    "expected_product": "1/8"
+  },
+  "scope": "Fixed transition rule and stated finite horizons; exact rational probabilities."
+}

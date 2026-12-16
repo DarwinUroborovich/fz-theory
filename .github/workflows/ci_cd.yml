@@ -1,41 +1,39 @@
-name: FZ Theory Verification
+name: FZ reproducibility
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [master]
   pull_request:
-    branches: [ "master" ]
+    branches: [master]
+  workflow_dispatch:
   schedule:
-    - cron: '0 0 * * 0'  # Еженедельная проверка по воскресеньям
+    - cron: '0 0 * * 0'
+
+permissions:
+  contents: read
 
 jobs:
-  test:
-    runs-on: windows-latest  # Важно для Windows-совместимости
-    strategy:
-      matrix:
-        python-version: ['3.9', '3.10', '3.11']
-    
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-    - uses: actions/checkout@v4
-    
-    - name: Set up Python ${{ matrix.python-version }}
-      uses: actions/setup-python@v5
-      with:
-        python-version: ${{ matrix.python-version }}
-    
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install -r requirements.txt
-      shell: cmd
-    
-    - name: Run unit tests
-      run: |
-        python -m unittest validation/critical_tests.py
-      shell: cmd
-    
-    - name: Archive verification results
-      uses: actions/upload-artifact@v4
-      with:
-        name: verification-results-python-${{ matrix.python-version }}
-        path: validation/
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check publication files
+        run: sha256sum --check SHA256SUMS
+      - name: Install numerical dependency
+        run: python -m pip install -r reproducibility/requirements.txt
+      - name: Run all seven mathematical checks
+        run: python -B reproducibility/run_checks.py
+      - name: Compare numerical outputs with the archived results
+        run: git diff --exit-code -- 'reproducibility/results/*.json' ':(exclude)reproducibility/results/run_manifest.json'
+      - name: Save execution record
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fz-verification
+          path: reproducibility/results/

@@ -1,0 +1,5 @@
+NUMERIC_STABILITY_CHECKS_PASSED
+p= 1E-10 N digits= 11 precision= 120 certified at N-1,N
+p= 1E-100 N digits= 101 precision= 210 certified at N-1,N
+p= 1E-500 N digits= 501 precision= 610 certified at N-1,N
+Saved: probability_numerics.json
