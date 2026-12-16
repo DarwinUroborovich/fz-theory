@@ -6,7 +6,7 @@
 
 **English title:** FZ Theory: Primary Life, Internal Time, and Nested Realities.
 
-[PDF на русском](docs/FZ_Theory_2_4_RU.pdf) · [English PDF](docs/FZ_Theory_2_4_EN.pdf) · [English README](README.md)
+[DOI версии 2.4](https://doi.org/10.5281/zenodo.25289590) · [PDF на русском](docs/FZ_Theory_2_4_RU.pdf) · [English PDF](docs/FZ_Theory_2_4_EN.pdf) · [English README](README.md)
 
 **Основная редакция для публикации и цитирования — английская.** [Русская статья](ARTICLE_RU.md) и [английская статья](ARTICLE_EN.md) содержат все девять разделов, математические приложения A–E и список литературы. Научные результаты и программы проверки общие для обеих редакций.
 
@@ -64,7 +64,7 @@ python3 -m venv .venv
 
 ## Цитирование
 
-DarwinUroborovich. (2026). *FZ Theory: Primary Life, Internal Time, and Nested Realities* (версия 2.4). Концептуальный препринт.
+DarwinUroborovich. (2026). *FZ Theory: Primary Life, Internal Time, and Nested Realities* (версия 2.4). Концептуальный препринт. [https://doi.org/10.5281/zenodo.25289590](https://doi.org/10.5281/zenodo.25289590)
 
 Оба языка статьи указаны в [файле цитирования](CITATION.cff). [Общий DOI Zenodo](https://doi.org/10.5281/zenodo.17613143) относится ко всей серии. Для цитирования прежнего выпуска v1.0.7 используйте [его архивную запись](https://doi.org/10.5281/zenodo.17618349).
 

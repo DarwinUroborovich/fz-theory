@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "DarwinUroborovich"
 version: "2.4"
+doi: "10.5281/zenodo.25289590"
 date-released: "2026-12-16"
 repository-code: "https://github.com/DarwinUroborovich/fz-theory"
 license: MIT
@@ -31,6 +32,7 @@ preferred-citation:
   authors:
     - family-names: "DarwinUroborovich"
   version: "2.4"
+  doi: "10.5281/zenodo.25289590"
   year: 2026
   month: 12
   date-released: "2026-12-16"

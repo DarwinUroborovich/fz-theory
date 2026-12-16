@@ -4,7 +4,7 @@
 Conceptual preprint, version **2.4**  
 Manuscript dated 9 December 2026 · Released 16 December 2026
 
-[English PDF](docs/FZ_Theory_2_4_EN.pdf) · [PDF на русском](docs/FZ_Theory_2_4_RU.pdf) · [Русское описание](README_RU.md)
+[Version 2.4 DOI](https://doi.org/10.5281/zenodo.25289590) · [English PDF](docs/FZ_Theory_2_4_EN.pdf) · [PDF на русском](docs/FZ_Theory_2_4_RU.pdf) · [Русское описание](README_RU.md)
 
 **English is the primary edition for reading and citation.** The [English article](ARTICLE_EN.md) and the [complete Russian edition](ARTICLE_RU.md) each contain all nine sections, mathematical Appendices A–E and references. They share the same results and verification code.
 
@@ -62,7 +62,7 @@ General claims about arbitrary horizons and infinite sequences rely on the proof
 
 ## Citation
 
-DarwinUroborovich. (2026). *FZ Theory: Primary Life, Internal Time, and Nested Realities* (version 2.4). Conceptual preprint.
+DarwinUroborovich. (2026). *FZ Theory: Primary Life, Internal Time, and Nested Realities* (version 2.4). Conceptual preprint. [https://doi.org/10.5281/zenodo.25289590](https://doi.org/10.5281/zenodo.25289590)
 
 The [citation file](CITATION.cff) records both article languages. The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.17613143) covers the entire series. For the historical v1.0.7 release, use its [archived record](https://doi.org/10.5281/zenodo.17618349).
 
