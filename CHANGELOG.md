@@ -1,43 +1,30 @@
-# Изменения FZ
+# FZ Theory release history
 
-## 2.4 — 2026-12-16
+[Русский журнал изменений](CHANGELOG_RU.md)
 
-Дата рукописи — 9 декабря 2026 года. [English release notes](RELEASE_NOTES_EN.md).
+## 2.4 · 16 December 2026
 
-### Концепция и изложение
+The manuscript is dated 9 December 2026. English is the primary edition for publication and citation. The standalone Russian edition contains the complete article and all five mathematical appendices.
 
-- Подготовлена самостоятельная статья «Теория FZ: первичная жизнь, внутреннее время и вложенные реальности» в двух полных отдельных языковых редакциях — русской и английской; каждая содержит аннотацию, основной текст, математические приложения A–E и список литературы.
-- Уточнено понятие первичной жизни относительно цепочки реализаций. Сохранены предфизическая постановка PND и гипотеза минимальной самосогласованной пары MSCP.
-- Разделены онтологические постулаты, математические утверждения, гипотеза физического осуществления и возможные эмпирические расширения.
+### Theory and scope
 
-### Вероятностное ядро
+- Defined primacy relative to a chain of realizations and stated the minimal self-consistent pair hypothesis explicitly.
+- Distinguished ontological postulates, mathematical results and hypotheses about physical realization.
+- Specified how changes and clock readings define internal time, when a common rate factor can be removed, and how a carrier can realize a system with variable delays.
 
-- Систематизированы условия первого успеха, условные вероятности после предшествующих неудач и ограничения аргумента бесконечности.
-- Различены достижимость успешного класса, повторные успехи, покрытие пространства возможностей и влияние общего скрытого параметра.
-- Приведены точные целые пороги и оценки погрешности экспоненциального приближения.
+### Probability, memory and recovery
 
-### Память и восстановление
+- Distinguished the exact Bernoulli formula from the exponential approximation. Added bounds on approximation error, certified integer thresholds and a criterion for first success under dependence.
+- Separated probability measures on laws, initial states and observed histories. Added counterexamples for hidden parameters and finitely additive probabilities.
+- Compared a one-bit controller with a specified class of reactive policies. Stated the conditions under which errors, initial states and interventions can be treated independently.
+- Derived a limitation of the three-bit construction and a four-bit recovery example, with survival recurrences under noise.
 
-- Описаны допустимые протоколы вмешательства и условия совместной независимости ошибок и начального состояния.
-- Различены меры механизмов и наблюдаемых историй; приведён пример неидентифицируемости причинного эффекта по невозмущённой истории.
-- Сформулировано преимущество одного сохраняемого бита над определённым реактивным классом в общей частично наблюдаемой среде.
-- Добавлены ограничение специальной трёхбитной конструкции, четырёхбитный пример восстановления и точная рекурсия сохранения при шуме.
+### Reproducibility
 
-### Внутреннее время и вложенность
+- Published separate English and Russian PDF, DOCX and Markdown editions, their sources and the document builder.
+- Replaced the previous demonstration and tests with [seven verification modules](reproducibility/README_EN.md), a common runner and [recorded results](reproducibility/results/run_manifest.json).
+- Updated citation metadata and retained the MIT license. The archived release below preserves the original implementation.
 
-- Уточнены условия устранения общего положительного множителя полной динамики через перепараметризацию времени.
-- Разделены перепараметризация данной траектории, единственность решения и диапазон внутренних часов.
-- Приведена реализация дочернего автомата с переменными задержками носителя и доказано соответствие циклов.
+## 1.0.7 · 15 November 2025
 
-### Публикация и воспроизводимость
-
-- Подготовлены две полные языковые редакции статьи с приложениями в PDF, DOCX и Markdown, а также четыре исходных Markdown-файла для сборки.
-- Добавлены отдельные руководства и описания выпуска на русском и английском языках. Перевод относится к той же версии 2.4 и не изменяет научные результаты.
-- Сборка выбирает редакцию параметром `--language ru` или `--language en`; обе редакции входят в один репозиторий и один выпуск.
-- Включены семь выполненных проверочных модулей, единый запуск, машинные результаты и контрольные суммы.
-- Для цитирования указаны автор, версия, оба языка статьи и дата выпуска. Устаревшие ссылки на архивные записи исправлены.
-- Сохранены авторство DarwinUroborovich и действующие условия MIT License.
-
-## 1.0.7 — 2025-11-15
-
-В [архивном выпуске GitHub](https://github.com/DarwinUroborovich/fz-theory/releases/tag/v1.0.7) сохранены прежний текст, LaTeX, демонстрация и исходные проверки. [Запись Zenodo](https://doi.org/10.5281/zenodo.17618349) относится только к этой версии. В 2.4 разделены точная дискретная вероятность и её экспоненциальное приближение.
+The [GitHub release](https://github.com/DarwinUroborovich/fz-theory/releases/tag/v1.0.7) and [Zenodo record](https://doi.org/10.5281/zenodo.17618349) preserve the earlier manuscript, LaTeX source, numerical examples and verification code.

@@ -1,6 +1,6 @@
 # FZ 2.4 — Primary Life, Internal Time, and Nested Realities
 
-Publication edition of the conceptual preprint by DarwinUroborovich. Two complete, separate language editions, Russian and English, belong to the same version 2.4 and present identical scientific results.
+English is the primary edition of this conceptual preprint by DarwinUroborovich. The complete Russian edition includes the same proofs, numerical results and references.
 
 FZ addresses the origin of primary life and its foundation, an internal description of time, and the possibility of nested realizations. The central MSCP hypothesis links a generative foundation with a self-sustaining observing organization. The article distinguishes this hypothesis from results provable within specific mathematical formulations.
 
@@ -17,8 +17,8 @@ FZ addresses the origin of primary life and its foundation, an internal descript
 
 | Edition | Complete Markdown | PDF | DOCX |
 | --- | --- | --- | --- |
-| Russian | [ARTICLE_RU.md](ARTICLE_RU.md) | [FZ_Theory_2_4_RU.pdf](docs/FZ_Theory_2_4_RU.pdf) | [FZ_Theory_2_4_RU.docx](docs/FZ_Theory_2_4_RU.docx) |
 | English | [ARTICLE_EN.md](ARTICLE_EN.md) | [FZ_Theory_2_4_EN.pdf](docs/FZ_Theory_2_4_EN.pdf) | [FZ_Theory_2_4_EN.docx](docs/FZ_Theory_2_4_EN.docx) |
+| Russian | [ARTICLE_RU.md](ARTICLE_RU.md) | [FZ_Theory_2_4_RU.pdf](docs/FZ_Theory_2_4_RU.pdf) | [FZ_Theory_2_4_RU.docx](docs/FZ_Theory_2_4_RU.docx) |
 
 Each edition includes the main article, mathematical Appendices A–E, and references. The four separate source files for the main articles and supplements, together with the document builder, are in `source`. The executable checks and recorded results are shared by both editions and are in `reproducibility`.
 

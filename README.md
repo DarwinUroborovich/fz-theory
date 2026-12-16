@@ -6,7 +6,7 @@ Manuscript dated 9 December 2026 · Released 16 December 2026
 
 [English PDF](docs/FZ_Theory_2_4_EN.pdf) · [PDF на русском](docs/FZ_Theory_2_4_RU.pdf) · [Русское описание](README_RU.md)
 
-This release contains **two complete, separate language editions of the same article**, in Russian and English. Each includes the main article, mathematical Appendices A–E, and references. Both editions share version 2.4, authorship, and scientific results.
+**English is the primary edition for reading and citation.** The [English article](ARTICLE_EN.md) and the [complete Russian edition](ARTICLE_RU.md) each contain all nine sections, mathematical Appendices A–E and references. They share the same results and verification code.
 
 ## About the Work
 
@@ -26,13 +26,13 @@ The finite constructions and numerical examples have explicitly stated scopes. T
 
 ## Read the Article
 
-| Material | Russian edition | English edition |
+| Material | English edition | Russian edition |
 | --- | --- | --- |
-| Complete article and mathematical appendices in Markdown | [ARTICLE_RU.md](ARTICLE_RU.md) | [ARTICLE_EN.md](ARTICLE_EN.md) |
-| Complete article and appendices in PDF | [FZ_Theory_2_4_RU.pdf](docs/FZ_Theory_2_4_RU.pdf) | [FZ_Theory_2_4_EN.pdf](docs/FZ_Theory_2_4_EN.pdf) |
-| Editable Word document | [FZ_Theory_2_4_RU.docx](docs/FZ_Theory_2_4_RU.docx) | [FZ_Theory_2_4_EN.docx](docs/FZ_Theory_2_4_EN.docx) |
-| Main article source | [FZ_Article_Main_RU.md](source/FZ_Article_Main_RU.md) | [FZ_Article_Main_EN.md](source/FZ_Article_Main_EN.md) |
-| Mathematical supplement source | [FZ_Mathematical_Supplement_RU.md](source/FZ_Mathematical_Supplement_RU.md) | [FZ_Mathematical_Supplement_EN.md](source/FZ_Mathematical_Supplement_EN.md) |
+| Complete article and mathematical appendices in Markdown | [ARTICLE_EN.md](ARTICLE_EN.md) | [ARTICLE_RU.md](ARTICLE_RU.md) |
+| Complete article and appendices in PDF | [FZ_Theory_2_4_EN.pdf](docs/FZ_Theory_2_4_EN.pdf) | [FZ_Theory_2_4_RU.pdf](docs/FZ_Theory_2_4_RU.pdf) |
+| Editable Word document | [FZ_Theory_2_4_EN.docx](docs/FZ_Theory_2_4_EN.docx) | [FZ_Theory_2_4_RU.docx](docs/FZ_Theory_2_4_RU.docx) |
+| Main article source | [FZ_Article_Main_EN.md](source/FZ_Article_Main_EN.md) | [FZ_Article_Main_RU.md](source/FZ_Article_Main_RU.md) |
+| Mathematical supplement source | [FZ_Mathematical_Supplement_EN.md](source/FZ_Mathematical_Supplement_EN.md) | [FZ_Mathematical_Supplement_RU.md](source/FZ_Mathematical_Supplement_RU.md) |
 
 Document builder: [build_documents.py](source/build_documents.py). Instructions for rebuilding both editions: [BUILD.md](source/BUILD.md).
 
@@ -69,4 +69,4 @@ The [citation file](CITATION.cff) records both article languages. The [Zenodo co
 
 The materials are distributed under the [MIT License](LICENSE), retained from the original project. The author's pseudonym is DarwinUroborovich. The historical copyright notice is preserved in the license file.
 
-Version changes are recorded in [CHANGELOG.md](CHANGELOG.md). Release notes are available in [Russian](RELEASE_NOTES_RU.md) and [English](RELEASE_NOTES_EN.md).
+Version changes are recorded in [CHANGELOG.md](CHANGELOG.md). Release notes are available in [English](RELEASE_NOTES_EN.md) and [Russian](RELEASE_NOTES_RU.md).

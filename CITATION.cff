@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the article using the preferred-citation entry."
-title: "Теория FZ: первичная жизнь, внутреннее время и вложенные реальности"
+title: "FZ Theory: Primary Life, Internal Time, and Nested Realities"
 type: software
 authors:
   - family-names: "DarwinUroborovich"
@@ -17,22 +17,17 @@ keywords:
   - "functional memory"
   - "FZ Theory"
 abstract: >-
-  A conceptual preprint on primary life and its generative foundation,
-  relational internal time, and nested realizations. Conditional probability
-  results and finite constructions of functional memory are distinguished
-  from ontological postulates and hypotheses of physical realization.
-  Complete Russian and English editions of the same version are provided
-  as separate files, each including the article and mathematical appendices.
-  The accompanying code supports reproducibility of the stated finite
-  and numerical checks.
-  Концептуальный препринт о первичной жизни и её генеративном основании,
-  внутреннем времени и вложенных реализациях. Полные русская и английская
-  редакции одной версии представлены отдельными файлами; каждая включает
-  статью и математические приложения. Условные математические результаты
-  отделены от онтологических постулатов и гипотез физического осуществления.
+  FZ investigates primary life, internal time and nested realities.
+  It derives a criterion for first success under stated probability
+  assumptions, quantifies the advantage of memory in a finite task,
+  and examines recovery under noise and variable carrier delays.
+  The paper distinguishes these results from its central hypothesis
+  about a generative foundation and an observing organization.
+  English is the primary edition. A complete Russian edition and
+  seven reproducible computational checks accompany the article.
 preferred-citation:
   type: article
-  title: "Теория FZ: первичная жизнь, внутреннее время и вложенные реальности"
+  title: "FZ Theory: Primary Life, Internal Time, and Nested Realities"
   authors:
     - family-names: "DarwinUroborovich"
   version: "2.4"
@@ -41,5 +36,5 @@ preferred-citation:
   date-released: "2026-12-16"
   url: "https://github.com/DarwinUroborovich/fz-theory/releases/tag/v2.4"
   languages:
-    - ru
     - en
+    - ru
