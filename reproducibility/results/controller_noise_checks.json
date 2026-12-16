@@ -1,0 +1,156 @@
+{
+  "scope": "Independent finite verification; infinite claims require analytic proofs.",
+  "horizons_and_basin": {
+    "trajectories": 16384,
+    "horizon_checks": 212992,
+    "horizons": "0 through 12 inclusive",
+    "state_count": 24,
+    "invariant_count": 6,
+    "basin_count": 10,
+    "status": "PASS"
+  },
+  "independent_optimum_two_trials": {
+    "controllers": 4096,
+    "distinct_success_masks": 31,
+    "parameter_cases": 125,
+    "noise_scope": "mutually independent critical flips; all other flips zero",
+    "status": "PASS"
+  },
+  "freshness_counterexample": {
+    "status": "COUNTEREXAMPLE_CONFIRMED",
+    "cases": [
+      {
+        "trials": 1,
+        "equiprobable_paths": 4,
+        "counterexample_survival": "1",
+        "bound_without_freshness": "1/2",
+        "original_pi_star_survival": "1/2"
+      },
+      {
+        "trials": 2,
+        "equiprobable_paths": 8,
+        "counterexample_survival": "1",
+        "bound_without_freshness": "1/2",
+        "original_pi_star_survival": "1/4"
+      },
+      {
+        "trials": 3,
+        "equiprobable_paths": 16,
+        "counterexample_survival": "1",
+        "bound_without_freshness": "1/2",
+        "original_pi_star_survival": "1/8"
+      },
+      {
+        "trials": 4,
+        "equiprobable_paths": 32,
+        "counterexample_survival": "1",
+        "bound_without_freshness": "1/2",
+        "original_pi_star_survival": "1/16"
+      },
+      {
+        "trials": 5,
+        "equiprobable_paths": 64,
+        "counterexample_survival": "1",
+        "bound_without_freshness": "1/2",
+        "original_pi_star_survival": "1/32"
+      },
+      {
+        "trials": 6,
+        "equiprobable_paths": 128,
+        "counterexample_survival": "1",
+        "bound_without_freshness": "1/2",
+        "original_pi_star_survival": "1/64"
+      }
+    ]
+  },
+  "mixed_pre_post_timing": {
+    "trajectories": 16384,
+    "surviving_trajectories": 4096,
+    "weighted_mixed_survival": "57/140",
+    "status": "PASS"
+  },
+  "conditional_hazards": {
+    "status": "PASS",
+    "shared_error_cases": [
+      {
+        "trials": 1,
+        "survival": "2/3",
+        "hazards": [
+          "1/3"
+        ]
+      },
+      {
+        "trials": 2,
+        "survival": "2/3",
+        "hazards": [
+          "1/3",
+          "0"
+        ]
+      },
+      {
+        "trials": 3,
+        "survival": "2/3",
+        "hazards": [
+          "1/3",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "trials": 4,
+        "survival": "2/3",
+        "hazards": [
+          "1/3",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "trials": 5,
+        "survival": "2/3",
+        "hazards": [
+          "1/3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "trials": 6,
+        "survival": "2/3",
+        "hazards": [
+          "1/3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "trials": 7,
+        "survival": "2/3",
+        "hazards": [
+          "1/3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "additional_dependent_law_support": 32
+  },
+  "product_examples_and_filter": {
+    "finite_product_checks_each": 40,
+    "nonsummable_example": "epsilon_j=1/(j+2), product_N=1/(N+1), limit=0",
+    "summable_example": "epsilon_j=1/(j+2)^2, product_N=(N+2)/(2*(N+1)), limit=1/2",
+    "one_bit_OR_filter_accuracy": "477/500",
+    "single_noisy_observation_accuracy": "9/10",
+    "status": "PASS"
+  }
+}

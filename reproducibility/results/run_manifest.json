@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-12-09T08:18:56.815571+00:00",
+  "finished_utc": "2026-12-09T08:19:01.138522+00:00",
+  "python_version": "3.12.16",
+  "python_implementation": "CPython",
+  "numpy_version": "2.3.5",
+  "assertions_enabled": true,
+  "source_sha256": {
+    "finite_family_counts.py": "a5c0e6b52058e35b6a767f59ea9131afe22ba10b2836d863b8ae131ac20c5e4f",
+    "memory_controller_checks.py": "2422d1db7c22dff0d4663058f3ee580ae573e3a866760627eb2dba14c3803cb5",
+    "memory_prior_noise_checks.py": "cec0bef2ede1daa69a54809aff1f41965d9089be195110e2bf7c4ebd91d5ef7c",
+    "controller_noise_checks.py": "52dc8ca62d02da4fe505410f9bb360acde70dc98aff6476fe979372c37ab58f0",
+    "intervention_checks.py": "2f41c9e4d0b6c6f86544d6c0485280dc5bb6305ae0a71af590b1b93eedfa66df",
+    "recovery_information_checks.py": "c0ac3624c432e0eeb592b8a28f2f61459ae70e07daf1ca954cdc1558b77d14f3",
+    "probability_numerics.py": "ec0d1c9c3e678428e2625e9c21f6f81e872c5a44ae1e5e1c21b802c0973c8d10",
+    "run_checks.py": "e6b5c8eaa5266856c152cc9bfd6befffbec28baa8d06c1b465fbc153ff6a2632"
+  },
+  "runs": [
+    {
+      "script": "finite_family_counts.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 3.273844,
+      "stdout_file": "results/logs/finite_family_counts.stdout.txt",
+      "stderr_file": "results/logs/finite_family_counts.stderr.txt",
+      "stdout_sha256": "5f9e29a75749ebcfcb9ac0fbd4e81e1b03d5eeed558ab26851ad6c498b5820a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "memory_controller_checks.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.209079,
+      "stdout_file": "results/logs/memory_controller_checks.stdout.txt",
+      "stderr_file": "results/logs/memory_controller_checks.stderr.txt",
+      "stdout_sha256": "fc6c27355ffaea6c72d7516d96f91ba9e40e9a8ccdddfa320e82c86948fd2722",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "memory_prior_noise_checks.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.08302,
+      "stdout_file": "results/logs/memory_prior_noise_checks.stdout.txt",
+      "stderr_file": "results/logs/memory_prior_noise_checks.stderr.txt",
+      "stdout_sha256": "1df0a7d882af9faffaf1575f1011a2631bcf240893990479ff0d2509ec7c273d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "controller_noise_checks.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.225643,
+      "stdout_file": "results/logs/controller_noise_checks.stdout.txt",
+      "stderr_file": "results/logs/controller_noise_checks.stderr.txt",
+      "stdout_sha256": "7303d14a5c8c44daa1318fb95f3ebabc99643f5f7119ee69e44420b51e194215",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "intervention_checks.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.094833,
+      "stdout_file": "results/logs/intervention_checks.stdout.txt",
+      "stderr_file": "results/logs/intervention_checks.stderr.txt",
+      "stdout_sha256": "98f000ace81d72199794d32ac892c7d24a196fb37c04a7f9c4439ccec30dabc7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "recovery_information_checks.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.243116,
+      "stdout_file": "results/logs/recovery_information_checks.stdout.txt",
+      "stderr_file": "results/logs/recovery_information_checks.stderr.txt",
+      "stdout_sha256": "472fad821aa0715ae1f097d6a900cef59383f9e3a7d79c9b186822b6193400e2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "probability_numerics.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.184721,
+      "stdout_file": "results/logs/probability_numerics.stdout.txt",
+      "stderr_file": "results/logs/probability_numerics.stderr.txt",
+      "stdout_sha256": "b77082230c5fc29de232cb5a502f818440d3f0ff0a2e0112465b5e86aba65972",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "result_sha256": {
+    "finite_family_counts.json": "afb225b972f07c497e48d07f32e2597e24e7eddcfcfecfdad58e7ebd4c6b1e48",
+    "memory_controller_checks.json": "263c73d09f83e8d9508cb4f3a2e34d60ddc4f6de5591c2138310c1dbb78e386e",
+    "memory_prior_noise_checks.json": "39e4dad304f5102ebb2980ac5facb3a1e9f85dffb0f5f314c1ed0e14d94aba25",
+    "controller_noise_checks.json": "d4bdcbde14087fa9ebd5b7372553d77b62e752d4010165ffda2a93cd1d2d4730",
+    "intervention_checks.json": "8b9693fd8e680c7f36ec4fafb926abeb114efcfe1f3f5f84ea15e3aa2333dc42",
+    "recovery_information_checks.json": "cef22575e4e7e06bb0064d9b38f616e43ea8e68804aba34a2aa8b3e73a2dcec1",
+    "probability_numerics.json": "c7a3eb8b865979b15219c2a7b0ed11fea06d1796e5008d59fe8e52a9eca334e2"
+  },
+  "scope": "Executed finite enumerations and numerical certificates; general proofs are in the article and mathematical supplement."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "counts": {
+    "all_laws": 16777216,
+    "selected_family_laws": 4096,
+    "family_fraction": "1/4096",
+    "fixed_EM_ensemble": 256,
+    "fixed_EM_selected": 1,
+    "fixed_EM_absorbing_ensemble": 16,
+    "fixed_EM_absorbing_selected": 1,
+    "size_weight_one_twelfth_family_mass": "1/49152",
+    "size_weight_one_twelfth_selected_pair_mass": "1/196608"
+  },
+  "trajectories": {
+    "cycle_sequences": 2,
+    "all_sequences": 590,
+    "four_step_path_cases": 524288,
+    "probability_schedules": 6
+  },
+  "symmetries": {
+    "bit_polarity_saturation": 16384,
+    "cube_symmetry_saturation": 49152,
+    "all_state_relabelings_saturation": 965328,
+    "both_phase_recovery_implies_viability_closure": true,
+    "scope": "Counts of labeled laws in family saturations, not isomorphism classes."
+  }
+}

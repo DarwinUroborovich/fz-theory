@@ -1,0 +1,113 @@
+{
+  "scope": "Finite recovery and information checks; general proofs are in the mathematical supplement.",
+  "k3_recovery": {
+    "status": "PASS",
+    "local_row_assignments_checked": 256,
+    "cases": [
+      {
+        "cycle": [
+          1,
+          5
+        ],
+        "recovering_rows_for_flipped_states": 8,
+        "laws_with_arbitrary_dead_rows": 32768,
+        "laws_with_absorbing_dead_sector": 2048
+      },
+      {
+        "cycle": [
+          1,
+          7
+        ],
+        "recovering_rows_for_flipped_states": 8,
+        "laws_with_arbitrary_dead_rows": 32768,
+        "laws_with_absorbing_dead_sector": 2048
+      },
+      {
+        "cycle": [
+          3,
+          5
+        ],
+        "recovering_rows_for_flipped_states": 8,
+        "laws_with_arbitrary_dead_rows": 32768,
+        "laws_with_absorbing_dead_sector": 2048
+      },
+      {
+        "cycle": [
+          3,
+          7
+        ],
+        "recovering_rows_for_flipped_states": 8,
+        "laws_with_arbitrary_dead_rows": 32768,
+        "laws_with_absorbing_dead_sector": 2048
+      }
+    ],
+    "scope": "A is a genuine two-cycle; Delta=0 for all viable starts.",
+    "nonabsorbing_dead_start_counterexample": {
+      "law": [
+        3,
+        3,
+        0,
+        5,
+        0,
+        3,
+        0,
+        5
+      ],
+      "initial_state": 0,
+      "normal": 1,
+      "single_flip": 0,
+      "Delta": 1
+    },
+    "if_only_set_invariance_is_required": {
+      "possible_permutations_on_A": 2,
+      "recovering_laws_for_fixed_A": 65536
+    },
+    "different_success_criterion_counterexample": {
+      "law": [
+        0,
+        7,
+        0,
+        5,
+        0,
+        3,
+        0,
+        5
+      ],
+      "initial_distribution": "uniform on A",
+      "success_set": "A, rather than all V=1 states",
+      "normal_one_step": "1",
+      "flipped_one_step": "1/2",
+      "cycle_membership_Delta": "1/2",
+      "viability_Delta": "0"
+    }
+  },
+  "k4_recovery_buffer": {
+    "status": "PASS",
+    "trajectories": 1022,
+    "horizons": "0 through 8",
+    "iid_probability_cases": 40,
+    "pathwise_rule": "survival iff the flip sequence has no adjacent ones",
+    "iid_recurrence": "P0=P1=1; Pn=(1-eps)P(n-1)+eps(1-eps)P(n-2)",
+    "interpretation": "A local recovery buffer; no reactive-class superiority proved."
+  },
+  "biased_overwrites": {
+    "status": "PASS",
+    "point_mass_law_schedule_cases": 1008,
+    "deterministic_schedule_vectors": 504,
+    "odd_horizon_counterexample": {
+      "h": 3,
+      "initial_state": 3,
+      "q": "2/3",
+      "survival": "4/27",
+      "fair_survival": "1/8"
+    },
+    "general_schedule_optimum": "max(alpha,beta), if the entire vector is independent of S0"
+  },
+  "mutual_information": {
+    "status": "PASS",
+    "correct_expression": "5/2 - (3/2)*log2(3)",
+    "correct_value": "0.122556248918265727819391584078275236860278388461278409316371018188353",
+    "functional_contrast_under_rand": "0",
+    "scope": "I or Delta I alone do not determine the functional contrast; no claim of orthogonality."
+  }
+}
