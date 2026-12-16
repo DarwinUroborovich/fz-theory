@@ -1,0 +1,4 @@
+MEMORY_PRIOR_NOISE_CHECKS_PASSED
+Biased-prior vectors: 3060
+Weighted noisy trajectories: 2048
+Result: memory_prior_noise_checks.json
